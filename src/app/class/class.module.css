@@ -1,0 +1,376 @@
+.container {
+  min-height: 100vh;
+}
+
+.systemIntro {
+  padding: 12rem 2rem 6rem;
+  background: #7BA8AB;
+  color: white;
+  text-align: center;
+}
+
+.systemIntro h2 {
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  font-size: 1.3rem;
+  margin-bottom: 3rem;
+  opacity: 0.9;
+}
+
+.systemContent h3 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  font-weight: 700;
+}
+
+.systemDesc p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 0.5rem;
+}
+
+.systemDesc h4 {
+  font-size: 2rem;
+  margin-top: 2rem;
+  color: #AFDFE4;
+}
+
+.degreeSystem {
+  padding: 6rem 2rem;
+  background: white;
+  text-align: center;
+}
+
+.degreeSystem h2 {
+  font-size: 3.5rem;
+  color: #C9A961;
+  margin-bottom: 4rem;
+  font-weight: 700;
+}
+
+.degreeContent {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.degreeBoxes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  margin-bottom: 4rem;
+}
+
+.degreeBox {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  background: #f8f9fa;
+  border: 4px solid #E6E7E8;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.degreeBoxMint {
+  background: #AFDFE4;
+  border-color: #AFDFE4;
+}
+
+.degreeLabel {
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 0.5rem;
+}
+
+.degreeBoxMint .degreeLabel {
+  color: white;
+}
+
+.degreeValue {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #3B3836;
+  margin: 0;
+}
+
+.degreeArrow {
+  font-size: 4rem;
+  color: #AFDFE4;
+  font-weight: 700;
+}
+
+.degreeInfo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.infoCard {
+  background: #f8f9fa;
+  padding: 2rem;
+  border-radius: 12px;
+}
+
+.infoCard p {
+  font-size: 1.1rem;
+  color: #3B3836;
+  line-height: 1.8;
+  margin-bottom: 0.5rem;
+}
+
+.infoHighlight {
+  color: #C9A961 !important;
+  font-weight: 700;
+}
+
+.dietSystem {
+  padding: 6rem 2rem;
+  background: #3B3836;
+  color: white;
+  text-align: center;
+}
+
+.dietBg h3 {
+  font-size: 1.3rem;
+  color: #AFDFE4;
+  margin-bottom: 1rem;
+}
+
+.dietBg h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.dietBg h1 {
+  font-size: 4rem;
+  color: #AFDFE4;
+  margin: 2rem 0 3rem;
+  font-weight: 700;
+}
+
+.systemBadges {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.systemBadges span {
+  background: white;
+  color: #3B3836;
+  padding: 1rem 2rem;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.educationProgram {
+  padding: 6rem 2rem;
+  background: #AFDFE4;
+  text-align: center;
+}
+
+.educationProgram h2 {
+  font-size: 3rem;
+  color: #3B3836;
+  margin-bottom: 1rem;
+}
+
+.programSubtitle {
+  font-size: 1.2rem;
+  color: #3B3836;
+  margin-bottom: 4rem;
+}
+
+.programList {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.programCard {
+  background: white;
+  padding: 2.5rem 2rem;
+  border-radius: 16px;
+  text-align: left;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.programCard:hover {
+  transform: translateY(-5px);
+}
+
+.programIcon {
+  width: 50px;
+  height: 50px;
+  background: #AFDFE4;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: white;
+  margin-bottom: 1.5rem;
+}
+
+.programCard h3 {
+  font-size: 1.3rem;
+  color: #3B3836;
+  margin-bottom: 1rem;
+}
+
+.programCard p {
+  color: #666;
+  line-height: 1.6;
+}
+
+.trainingCourses {
+  padding: 6rem 2rem;
+  background: white;
+  text-align: center;
+}
+
+.trainingCourses h2 {
+  font-size: 3rem;
+  color: #3B3836;
+  margin-bottom: 4rem;
+}
+
+.courseGrid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 3rem;
+}
+
+.courseCard {
+  background: #f8f9fa;
+  padding: 3rem 2rem;
+  border-radius: 16px;
+  text-align: left;
+  position: relative;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.courseCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.courseNumber {
+  position: absolute;
+  top: -20px;
+  right: 20px;
+  width: 60px;
+  height: 60px;
+  background: #AFDFE4;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: white;
+}
+
+.courseCard h3 {
+  font-size: 1.8rem;
+  color: #3B3836;
+  margin-bottom: 1.5rem;
+}
+
+.courseCard ul {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 2rem;
+}
+
+.courseCard li {
+  color: #666;
+  padding: 0.5rem 0;
+  padding-left: 1.5rem;
+  position: relative;
+}
+
+.courseCard li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: #AFDFE4;
+  font-size: 1.5rem;
+}
+
+.courseDuration {
+  background: #AFDFE4;
+  color: white;
+  padding: 0.75rem 1.5rem;
+  border-radius: 50px;
+  display: inline-block;
+  font-weight: 600;
+}
+
+.ctaSection {
+  padding: 6rem 2rem;
+  background: linear-gradient(135deg, #3B3836 0%, #2a2827 100%);
+  text-align: center;
+  color: white;
+}
+
+.ctaSection h2 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.ctaSection p {
+  font-size: 1.3rem;
+  margin-bottom: 3rem;
+  opacity: 0.9;
+}
+
+.ctaButton {
+  padding: 1.2rem 3rem;
+  background: #AFDFE4;
+  color: #3B3836;
+  border: none;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.ctaButton:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(175, 223, 228, 0.4);
+}
+
+@media (max-width: 768px) {
+  .degreeBoxes {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .degreeInfo {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .courseGrid {
+    grid-template-columns: 1fr;
+  }
+}
+

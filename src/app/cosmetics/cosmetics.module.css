@@ -1,0 +1,344 @@
+.container {
+  min-height: 100vh;
+}
+
+.productsIntro {
+  padding: 15rem 2rem 6rem;
+  background: white;
+  text-align: center;
+}
+
+.productsIntro h2 {
+  font-size: 3rem;
+  color: #3B3836;
+  margin-bottom: 2rem;
+}
+
+.separator {
+  color: #AFDFE4;
+  margin: 0 0.5rem;
+}
+
+.vibeBold {
+  font-weight: 700;
+  color: #0066CC;
+}
+
+.introDesc {
+  font-size: 1.3rem;
+  color: #666;
+  line-height: 1.8;
+}
+
+.productCategories {
+  padding: 6rem 2rem;
+  background: #f8f9fa;
+}
+
+.categoryGrid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 3rem;
+}
+
+.categoryCard {
+  background: white;
+  padding: 4rem 3rem;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.categoryCard:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.12);
+}
+
+.categoryIcon {
+  font-size: 4rem;
+  margin-bottom: 2rem;
+}
+
+.categoryCard h3 {
+  font-size: 2.5rem;
+  color: #3B3836;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.categoryCard > p {
+  font-size: 1.2rem;
+  color: #AFDFE4;
+  margin-bottom: 2rem;
+  font-weight: 600;
+}
+
+.categoryDesc {
+  color: #666 !important;
+  line-height: 1.8;
+  font-size: 1.1rem !important;
+}
+
+.productDetails {
+  padding: 6rem 2rem;
+  background: white;
+}
+
+.productDetails h2 {
+  font-size: 2.5rem;
+  color: #3B3836;
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.detailsGrid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.detailCard {
+  background: #f8f9fa;
+  padding: 3rem 2rem;
+  border-radius: 16px;
+  text-align: center;
+  position: relative;
+  transition: all 0.3s ease;
+}
+
+.detailCard:hover {
+  transform: translateY(-5px);
+  background: #AFDFE4;
+}
+
+.detailCard:hover .detailNumber {
+  background: white;
+  color: #AFDFE4;
+}
+
+.detailNumber {
+  position: absolute;
+  top: -20px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 60px;
+  height: 60px;
+  background: #AFDFE4;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 1.2rem;
+  transition: all 0.3s ease;
+}
+
+.detailCard h3 {
+  font-size: 1.5rem;
+  color: #3B3836;
+  margin: 1.5rem 0 1rem;
+}
+
+.detailCard p {
+  color: #666;
+  line-height: 1.7;
+}
+
+.benefits {
+  padding: 6rem 2rem;
+  background: #AFDFE4;
+}
+
+.benefits h2 {
+  font-size: 2.5rem;
+  color: #3B3836;
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.benefitsList {
+  max-width: 1000px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 2rem;
+}
+
+.benefitItem {
+  background: white;
+  padding: 2rem;
+  border-radius: 16px;
+  display: flex;
+  gap: 1.5rem;
+  align-items: flex-start;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.benefitItem:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.benefitIcon {
+  font-size: 3rem;
+  flex-shrink: 0;
+}
+
+.benefitText h4 {
+  font-size: 1.2rem;
+  color: #3B3836;
+  margin-bottom: 0.5rem;
+}
+
+.benefitText p {
+  color: #666;
+  line-height: 1.6;
+}
+
+.usageGuide {
+  padding: 6rem 2rem;
+  background: white;
+  text-align: center;
+}
+
+.usageGuide h2 {
+  font-size: 2.5rem;
+  color: #3B3836;
+  margin-bottom: 4rem;
+}
+
+.guideSteps {
+  max-width: 1200px;
+  margin: 0 auto 3rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.guideStep {
+  background: #f8f9fa;
+  padding: 3rem 2rem;
+  border-radius: 16px;
+  flex: 1;
+  min-width: 250px;
+  max-width: 300px;
+}
+
+.stepNumber {
+  background: #AFDFE4;
+  color: white;
+  padding: 0.5rem 1.5rem;
+  border-radius: 50px;
+  display: inline-block;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+}
+
+.guideStep h3 {
+  font-size: 1.5rem;
+  color: #3B3836;
+  margin-bottom: 0.5rem;
+}
+
+.guideStep p {
+  color: #666;
+}
+
+.guideArrow {
+  font-size: 2rem;
+  color: #AFDFE4;
+  font-weight: 700;
+}
+
+.guideNote {
+  color: #999;
+  font-size: 0.95rem;
+  line-height: 1.8;
+  margin-top: 2rem;
+}
+
+.purchaseCTA {
+  padding: 6rem 2rem;
+  background: linear-gradient(135deg, #3B3836 0%, #2a2827 100%);
+  text-align: center;
+  color: white;
+}
+
+.purchaseCTA h2 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.purchaseCTA p {
+  font-size: 1.3rem;
+  margin-bottom: 3rem;
+  opacity: 0.9;
+}
+
+.ctaButtons {
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.ctaButton,
+.ctaButtonSecondary {
+  padding: 1.2rem 3rem;
+  border: none;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.ctaButton {
+  background: #AFDFE4;
+  color: #3B3836;
+}
+
+.ctaButton:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(175, 223, 228, 0.4);
+}
+
+.ctaButtonSecondary {
+  background: transparent;
+  color: white;
+  border: 2px solid white;
+}
+
+.ctaButtonSecondary:hover {
+  background: white;
+  color: #3B3836;
+  transform: translateY(-3px);
+}
+
+@media (max-width: 768px) {
+  .categoryGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .benefitsList {
+    grid-template-columns: 1fr;
+  }
+
+  .guideSteps {
+    flex-direction: column;
+  }
+
+  .guideArrow {
+    transform: rotate(90deg);
+  }
+}
+

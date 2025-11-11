@@ -1,0 +1,280 @@
+.container {
+  min-height: 100vh;
+}
+
+.naverReview {
+  padding: 15rem 2rem 6rem;
+  background: white;
+  text-align: center;
+}
+
+.naverReview h2 {
+  font-size: 2.5rem;
+  color: #3B3836;
+  margin-bottom: 3rem;
+}
+
+.highlight {
+  color: #AFDFE4;
+}
+
+.reviewCard {
+  max-width: 500px;
+  margin: 0 auto;
+  padding: 3rem;
+  background: #f8f9fa;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.naverLogo {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #03C75A;
+  margin-bottom: 1rem;
+}
+
+.reviewStars {
+  font-size: 2.5rem;
+  color: #FFD700;
+  margin-bottom: 1rem;
+}
+
+.reviewCount {
+  font-size: 1.1rem;
+  color: #666;
+}
+
+.successStories {
+  padding: 6rem 2rem;
+  background: #AFDFE4;
+  text-align: center;
+}
+
+.successStories h2 {
+  font-size: 2.5rem;
+  color: #3B3836;
+  margin-bottom: 1rem;
+}
+
+.storiesSubtitle {
+  font-size: 1.2rem;
+  color: #3B3836;
+  margin-bottom: 4rem;
+}
+
+.statsGrid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 2rem;
+}
+
+.statCard {
+  background: white;
+  padding: 3rem 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.statCard:hover {
+  transform: translateY(-5px);
+}
+
+.statNumber {
+  font-size: 3.5rem;
+  font-weight: 700;
+  color: #AFDFE4;
+  margin-bottom: 1rem;
+}
+
+.statCard p {
+  font-size: 1.2rem;
+  color: #3B3836;
+  font-weight: 600;
+}
+
+.customerReviews {
+  padding: 6rem 2rem;
+  background: white;
+}
+
+.customerReviews h2 {
+  font-size: 2.5rem;
+  color: #3B3836;
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.reviewGrid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 2rem;
+}
+
+.reviewItem {
+  background: #f8f9fa;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.reviewItem:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+.reviewHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.reviewerInfo h3 {
+  font-size: 1.2rem;
+  color: #3B3836;
+  margin-bottom: 0.3rem;
+}
+
+.reviewerInfo p {
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.reviewDate {
+  font-size: 0.9rem;
+  color: #999;
+}
+
+.reviewRating {
+  color: #FFD700;
+  font-size: 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.reviewContent {
+  color: #666;
+  line-height: 1.7;
+  font-size: 1.05rem;
+}
+
+.ownerReviews {
+  padding: 6rem 2rem;
+  background: #f8f9fa;
+}
+
+.ownerReviews h2 {
+  font-size: 2.5rem;
+  color: #3B3836;
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.ownerGrid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 3rem;
+}
+
+.ownerCard {
+  background: white;
+  padding: 3rem 2rem;
+  border-radius: 16px;
+  position: relative;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.ownerCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+}
+
+.ownerQuote {
+  font-size: 5rem;
+  color: #AFDFE4;
+  opacity: 0.3;
+  position: absolute;
+  top: 1rem;
+  left: 1rem;
+  font-family: Georgia, serif;
+}
+
+.ownerContent {
+  color: #666;
+  line-height: 1.8;
+  font-size: 1.05rem;
+  margin-bottom: 2rem;
+  position: relative;
+  z-index: 1;
+}
+
+.ownerInfo {
+  border-top: 2px solid #AFDFE4;
+  padding-top: 1.5rem;
+}
+
+.ownerName {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #3B3836;
+  margin-bottom: 0.3rem;
+}
+
+.ownerStore {
+  font-size: 1rem;
+  color: #666;
+}
+
+.ctaSection {
+  padding: 6rem 2rem;
+  background: linear-gradient(135deg, #AFDFE4 0%, #9bcdd2 100%);
+  text-align: center;
+  color: white;
+}
+
+.ctaSection h2 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.ctaSection p {
+  font-size: 1.3rem;
+  margin-bottom: 3rem;
+}
+
+.ctaButton {
+  padding: 1.2rem 3rem;
+  background: white;
+  color: #3B3836;
+  border: none;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.ctaButton:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+@media (max-width: 768px) {
+  .reviewGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .ownerGrid {
+    grid-template-columns: 1fr;
+  }
+}
+

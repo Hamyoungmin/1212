@@ -1,0 +1,262 @@
+.container {
+  min-height: 100vh;
+}
+
+.storeIntro {
+  padding: 15rem 2rem 6rem;
+  background: white;
+  text-align: center;
+}
+
+.storeIntro h2 {
+  font-size: 2.5rem;
+  color: #3B3836;
+  margin-bottom: 1.5rem;
+}
+
+.introDesc {
+  font-size: 1.2rem;
+  color: #666;
+  line-height: 1.8;
+}
+
+.storeFeatures {
+  padding: 6rem 2rem;
+  background: #f8f9fa;
+}
+
+.featureGrid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.featureCard {
+  background: white;
+  padding: 3rem 2rem;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.featureCard:hover {
+  transform: translateY(-5px);
+}
+
+.featureIcon {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+}
+
+.featureCard h3 {
+  font-size: 1.5rem;
+  color: #3B3836;
+  margin-bottom: 1rem;
+}
+
+.featureCard p {
+  color: #666;
+  line-height: 1.6;
+}
+
+.storeSearch {
+  padding: 6rem 2rem;
+  background: white;
+  text-align: center;
+}
+
+.storeSearch h2 {
+  font-size: 2.5rem;
+  color: #3B3836;
+  margin-bottom: 3rem;
+}
+
+.searchBox {
+  max-width: 600px;
+  margin: 0 auto 2rem;
+  display: flex;
+  gap: 1rem;
+}
+
+.searchInput {
+  flex: 1;
+  padding: 1.2rem 1.5rem;
+  border: 2px solid #E6E7E8;
+  border-radius: 50px;
+  font-size: 1.05rem;
+  outline: none;
+  transition: border-color 0.3s ease;
+}
+
+.searchInput:focus {
+  border-color: #AFDFE4;
+}
+
+.searchButton {
+  padding: 1.2rem 3rem;
+  background: #AFDFE4;
+  color: #3B3836;
+  border: none;
+  border-radius: 50px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.searchButton:hover {
+  background: #9bcdd2;
+  transform: translateY(-2px);
+}
+
+.regionButtons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.regionBtn {
+  padding: 0.8rem 1.8rem;
+  background: white;
+  color: #3B3836;
+  border: 2px solid #E6E7E8;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.regionBtn:hover {
+  background: #AFDFE4;
+  border-color: #AFDFE4;
+  color: white;
+}
+
+.storeList {
+  padding: 4rem 2rem 6rem;
+  background: white;
+}
+
+.storeCards {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 2rem;
+}
+
+.storeCard {
+  background: #f8f9fa;
+  padding: 2.5rem;
+  border-radius: 16px;
+  position: relative;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.storeCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+}
+
+.storeNumber {
+  position: absolute;
+  top: 1.5rem;
+  right: 1.5rem;
+  width: 50px;
+  height: 50px;
+  background: #AFDFE4;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: white;
+  font-size: 1.2rem;
+}
+
+.storeCard h3 {
+  font-size: 1.8rem;
+  color: #3B3836;
+  margin-bottom: 1rem;
+}
+
+.address {
+  color: #666;
+  margin-bottom: 0.5rem;
+  line-height: 1.6;
+}
+
+.phone {
+  color: #3B3836;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+.detailBtn {
+  width: 100%;
+  padding: 1rem;
+  background: #3B3836;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.detailBtn:hover {
+  background: #AFDFE4;
+}
+
+.contactCTA {
+  padding: 6rem 2rem;
+  background: linear-gradient(135deg, #AFDFE4 0%, #9bcdd2 100%);
+  text-align: center;
+  color: white;
+}
+
+.contactCTA h2 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.contactCTA p {
+  font-size: 1.3rem;
+  margin-bottom: 2rem;
+}
+
+.ctaButton {
+  padding: 1.2rem 3rem;
+  background: white;
+  color: #3B3836;
+  border: none;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.ctaButton:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+@media (max-width: 768px) {
+  .searchBox {
+    flex-direction: column;
+  }
+
+  .storeCards {
+    grid-template-columns: 1fr;
+  }
+}
+

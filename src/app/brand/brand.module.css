@@ -1,0 +1,376 @@
+.container {
+  min-height: 100vh;
+}
+
+.brandIntro {
+  padding: 12rem 2rem 6rem;
+  background: #AFDFE4;
+  text-align: center;
+}
+
+.logoSection {
+  margin-bottom: 2rem;
+}
+
+.brandLogo {
+  display: inline-block;
+}
+
+.brandLogoImage {
+  margin: 0 auto 1rem;
+  display: block;
+}
+
+.logoMark {
+  width: 80px;
+  height: 80px;
+  border: 3px solid #3B3836;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-weight: 700;
+  color: #3B3836;
+  font-size: 28px;
+  line-height: 1;
+  gap: 3px;
+  margin: 0 auto 1rem;
+}
+
+.brandName {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #3B3836;
+  margin: 0;
+}
+
+.sectionTitle {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #3B3836;
+}
+
+.goldBracket {
+  color: #C9A961;
+  font-size: 3rem;
+  margin: 0 0.5rem;
+}
+
+.highlight {
+  color: #C9A961;
+}
+
+.businessPlan {
+  padding: 6rem 2rem;
+  background: white;
+}
+
+.planContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+}
+
+.planCard {
+  flex: 1;
+  background: #f8f9fa;
+  padding: 3rem 2rem;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.planCard h3 {
+  font-size: 1.8rem;
+  line-height: 1.5;
+  margin-bottom: 1.5rem;
+  color: #3B3836;
+}
+
+.planCard p {
+  color: #666;
+  line-height: 1.8;
+  font-size: 1.1rem;
+}
+
+.plusSign {
+  font-size: 4rem;
+  color: #AFDFE4;
+  font-weight: 700;
+}
+
+.dietTitle {
+  font-size: 3rem;
+  color: #C9A961;
+  margin-top: 1rem;
+}
+
+.dietSection {
+  padding: 6rem 2rem;
+  background: #f8f9fa;
+}
+
+.dietContent {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.dietText h2 {
+  font-size: 2.2rem;
+  line-height: 1.5;
+  color: #3B3836;
+  margin-bottom: 3rem;
+}
+
+.healthBeauty {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.healthBeauty h3 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+  color: #3B3836;
+}
+
+.healthBeauty p {
+  color: #666;
+  line-height: 1.8;
+}
+
+.dietImage {
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+}
+
+.storeImage {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.whatSection {
+  padding: 6rem 2rem;
+  background: white;
+  text-align: center;
+}
+
+.whatTitle {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+}
+
+.whatSection h3 {
+  font-size: 2.5rem;
+  color: #3B3836;
+  margin-bottom: 1.5rem;
+}
+
+.whatDesc {
+  font-size: 1.2rem;
+  color: #666;
+  line-height: 1.8;
+  margin-bottom: 3rem;
+}
+
+.whatContent {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.whatText {
+  background: #f8f9fa;
+  padding: 3rem;
+  border-radius: 16px;
+  text-align: left;
+}
+
+.whatText h4 {
+  font-size: 1.8rem;
+  color: #3B3836;
+  margin-bottom: 1.5rem;
+  line-height: 1.5;
+}
+
+.whatText p {
+  color: #666;
+  line-height: 1.8;
+  font-size: 1.05rem;
+}
+
+.temperatureSection {
+  padding: 6rem 2rem;
+  background: #E6E7E8;
+  text-align: center;
+}
+
+.tempMainTitle {
+  font-size: 3rem;
+  color: #3B3836;
+  font-weight: 700;
+  line-height: 1.5;
+  margin-bottom: 3rem;
+}
+
+.tempContent {
+  max-width: 800px;
+  margin: 0 auto 4rem;
+}
+
+.tempDesc {
+  font-size: 1.1rem;
+  color: #666;
+  line-height: 1.8;
+  margin-bottom: 2rem;
+}
+
+.tempBold {
+  font-size: 1.8rem;
+  color: #3B3836;
+  font-weight: 700;
+}
+
+.tempDegree {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.degreeTitle {
+  font-size: 3.5rem;
+  color: #C9A961;
+  margin-bottom: 3rem;
+  font-weight: 700;
+}
+
+.degreeCircles {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3rem;
+  margin-bottom: 3rem;
+}
+
+.degreeCircle {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  background: white;
+  border: 4px solid #E6E7E8;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.degreeCircleMint {
+  background: #AFDFE4;
+  border-color: #AFDFE4;
+}
+
+.degreeLabel {
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 0.5rem;
+}
+
+.degreeValue {
+  font-size: 3rem;
+  font-weight: 700;
+  color: #3B3836;
+  margin: 0;
+}
+
+.degreeArrow {
+  font-size: 4rem;
+  color: #AFDFE4;
+  font-weight: 700;
+}
+
+.degreeInfo {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.degreeInfo p {
+  font-size: 1.1rem;
+  color: #3B3836;
+  line-height: 1.8;
+}
+
+.systemBenefits {
+  padding: 6rem 2rem;
+  background: #3B3836;
+  color: white;
+  text-align: center;
+}
+
+.benefitsBg h3 {
+  font-size: 1.3rem;
+  color: #AFDFE4;
+  margin-bottom: 1rem;
+}
+
+.benefitsBg h2 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+.benefitsTitle {
+  font-size: 4rem;
+  color: #AFDFE4;
+  margin: 2rem 0 3rem;
+  font-weight: 700;
+}
+
+.benefitsList {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.benefitBadge {
+  background: white;
+  color: #3B3836;
+  padding: 1rem 2rem;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .planContainer {
+    flex-direction: column;
+  }
+
+  .dietContent {
+    grid-template-columns: 1fr;
+  }
+
+  .degreeCircles {
+    flex-direction: column;
+    gap: 2rem;
+  }
+
+  .degreeInfo {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+}
+

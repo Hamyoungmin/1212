@@ -1,0 +1,384 @@
+.container {
+  min-height: 100vh;
+}
+
+.latestNews {
+  padding: 15rem 2rem 6rem;
+  background: white;
+}
+
+.latestNews h2 {
+  font-size: 2.5rem;
+  color: #3B3836;
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.newsGrid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+  gap: 2rem;
+}
+
+.newsCard {
+  background: #f8f9fa;
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.newsCard:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12);
+}
+
+.newsLabel {
+  display: inline-block;
+  background: #AFDFE4;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.newsDate {
+  color: #999;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.newsCard h3 {
+  font-size: 1.5rem;
+  color: #3B3836;
+  margin-bottom: 1rem;
+  line-height: 1.4;
+}
+
+.newsCard p {
+  color: #666;
+  line-height: 1.7;
+  margin-bottom: 1.5rem;
+}
+
+.readMore {
+  background: none;
+  border: none;
+  color: #AFDFE4;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 0;
+  transition: color 0.3s ease;
+}
+
+.readMore:hover {
+  color: #9bcdd2;
+}
+
+.growthStats {
+  padding: 6rem 2rem;
+  background: #AFDFE4;
+  text-align: center;
+}
+
+.growthStats h2 {
+  font-size: 2.5rem;
+  color: #3B3836;
+  margin-bottom: 1rem;
+}
+
+.statsSubtitle {
+  font-size: 1.2rem;
+  color: #3B3836;
+  margin-bottom: 4rem;
+}
+
+.statsTimeline {
+  max-width: 1000px;
+  margin: 0 auto;
+  position: relative;
+}
+
+.statsTimeline::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 4px;
+  height: 100%;
+  background: white;
+}
+
+.timelineItem {
+  display: flex;
+  align-items: center;
+  margin-bottom: 3rem;
+  position: relative;
+}
+
+.timelineItem:nth-child(odd) {
+  justify-content: flex-end;
+}
+
+.timelineItem:nth-child(odd) .timelineContent {
+  text-align: right;
+  margin-right: 3rem;
+}
+
+.timelineItem:nth-child(even) {
+  justify-content: flex-start;
+}
+
+.timelineItem:nth-child(even) .timelineContent {
+  text-align: left;
+  margin-left: 3rem;
+}
+
+.timelineDot {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 30px;
+  height: 30px;
+  background: white;
+  border: 4px solid #3B3836;
+  border-radius: 50%;
+  z-index: 10;
+}
+
+.timelineContent {
+  background: white;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  flex: 0 0 40%;
+}
+
+.timelineContent h3 {
+  font-size: 1.5rem;
+  color: #AFDFE4;
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
+.timelineTitle {
+  font-size: 1.2rem !important;
+  color: #3B3836 !important;
+  font-weight: 600 !important;
+  margin-bottom: 0.5rem !important;
+}
+
+.timelineContent p {
+  color: #666;
+  line-height: 1.6;
+}
+
+.press {
+  padding: 6rem 2rem;
+  background: white;
+}
+
+.press h2 {
+  font-size: 2.5rem;
+  color: #3B3836;
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.pressGrid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+}
+
+.pressCard {
+  background: #f8f9fa;
+  padding: 2.5rem 2rem;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.pressCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+.pressIcon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.pressCard h3 {
+  font-size: 1.3rem;
+  color: #3B3836;
+  margin-bottom: 0.5rem;
+}
+
+.pressDate {
+  font-size: 0.9rem;
+  color: #999;
+  margin-bottom: 1rem;
+}
+
+.pressTitle {
+  color: #666;
+  line-height: 1.6;
+  font-weight: 500;
+}
+
+.notices {
+  padding: 6rem 2rem;
+  background: #f8f9fa;
+}
+
+.notices h2 {
+  font-size: 2.5rem;
+  color: #3B3836;
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.noticesList {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.noticeItem {
+  background: white;
+  padding: 1.5rem 2rem;
+  border-radius: 12px;
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.noticeItem:hover {
+  transform: translateX(5px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.noticeCategory {
+  background: #AFDFE4;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  flex-shrink: 0;
+}
+
+.noticeTitle {
+  flex: 1;
+  font-size: 1.1rem;
+  color: #3B3836;
+  font-weight: 500;
+}
+
+.noticeDate {
+  color: #999;
+  font-size: 0.9rem;
+  flex-shrink: 0;
+}
+
+.newsletter {
+  padding: 6rem 2rem;
+  background: linear-gradient(135deg, #AFDFE4 0%, #9bcdd2 100%);
+  text-align: center;
+  color: white;
+}
+
+.newsletter h2 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.newsletter p {
+  font-size: 1.3rem;
+  margin-bottom: 3rem;
+}
+
+.newsletterForm {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  gap: 1rem;
+}
+
+.emailInput {
+  flex: 1;
+  padding: 1.2rem 1.5rem;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  outline: none;
+}
+
+.subscribeBtn {
+  padding: 1.2rem 2.5rem;
+  background: #3B3836;
+  color: white;
+  border: none;
+  border-radius: 50px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.subscribeBtn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 768px) {
+  .newsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .statsTimeline::before {
+    left: 20px;
+  }
+
+  .timelineItem,
+  .timelineItem:nth-child(odd) {
+    justify-content: flex-start;
+  }
+
+  .timelineContent,
+  .timelineItem:nth-child(odd) .timelineContent {
+    text-align: left;
+    margin-left: 4rem;
+    margin-right: 0;
+  }
+
+  .timelineDot {
+    left: 20px;
+    transform: none;
+  }
+
+  .newsletterForm {
+    flex-direction: column;
+  }
+
+  .noticeItem {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+}
+
