@@ -239,6 +239,7 @@
   background: linear-gradient(135deg, #AFDFE4 0%, #9bcdd2 100%);
   text-align: center;
   color: white;
+  margin-bottom: -5rem;
 }
 
 .ctaSection h2 {
@@ -261,6 +262,8 @@
   font-weight: 600;
   cursor: pointer;
   transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-block;
 }
 
 .ctaButton:hover {

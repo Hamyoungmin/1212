@@ -1,6 +1,7 @@
 import styles from "./news.module.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import Link from "next/link";
 
 export default function NewsPage() {
   return (
@@ -19,7 +20,7 @@ export default function NewsPage() {
               전국 100호점 오픈을 기념하여 특별 이벤트를 진행합니다. 
               창업 상담 시 특별 혜택을 드립니다.
             </p>
-            <button className={styles.readMore}>자세히 보기 →</button>
+            <Link href="/news/1" className={styles.readMore}>자세히 보기 →</Link>
           </div>
           <div className={styles.newsCard}>
             <div className={styles.newsLabel}>보도자료</div>
@@ -29,7 +30,7 @@ export default function NewsPage() {
               6개월 만에 80여 개 매장 오픈, 
               다이어트 업계의 새로운 패러다임을 제시하며 빠르게 성장하고 있습니다.
             </p>
-            <button className={styles.readMore}>자세히 보기 →</button>
+            <Link href="/news/2" className={styles.readMore}>자세히 보기 →</Link>
           </div>
           <div className={styles.newsCard}>
             <div className={styles.newsLabel}>이벤트</div>
@@ -39,7 +40,7 @@ export default function NewsPage() {
               처음 방문하시는 고객님들을 위한 특별 체험 프로그램! 
               1회 무료 체험의 기회를 놓치지 마세요.
             </p>
-            <button className={styles.readMore}>자세히 보기 →</button>
+            <Link href="/news/3" className={styles.readMore}>자세히 보기 →</Link>
           </div>
         </div>
       </section>
@@ -125,36 +126,41 @@ export default function NewsPage() {
         <div className={styles.noticesList}>
           {[
             {
+              id: "4",
               category: "공지",
               title: "2024년 11월 정기 교육 일정 안내",
               date: "2024.10.25",
             },
             {
+              id: "5",
               category: "안내",
               title: "추석 연휴 본사 휴무 안내",
               date: "2024.09.20",
             },
             {
+              id: "6",
               category: "공지",
               title: "신규 장비 도입 안내",
               date: "2024.09.15",
             },
             {
+              id: "7",
               category: "이벤트",
               title: "창업 설명회 개최 안내",
               date: "2024.09.10",
             },
             {
+              id: "8",
               category: "안내",
               title: "여름 휴가 시즌 운영 안내",
               date: "2024.08.05",
             },
-          ].map((notice, index) => (
-            <div key={index} className={styles.noticeItem}>
+          ].map((notice) => (
+            <Link key={notice.id} href={`/news/${notice.id}`} className={styles.noticeItem}>
               <span className={styles.noticeCategory}>{notice.category}</span>
               <h3 className={styles.noticeTitle}>{notice.title}</h3>
               <span className={styles.noticeDate}>{notice.date}</span>
-            </div>
+            </Link>
           ))}
         </div>
       </section>

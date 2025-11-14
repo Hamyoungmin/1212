@@ -1,102 +1,162 @@
 .footer {
   background: #3B3836;
   color: white;
-  padding: 4rem 2rem 2rem;
+  padding: 3rem 2rem 1.5rem;
   margin-top: 5rem;
 }
 
-.footerContent {
+.footerMain {
   max-width: 1200px;
   margin: 0 auto;
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 3rem;
+}
+
+.footerTop {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
   margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 .brandSection {
   display: flex;
-  flex-direction: column;
+  align-items: center;
   gap: 1rem;
 }
 
 .footerLogo {
-  margin-bottom: 1rem;
   filter: brightness(0) invert(1);
-}
-
-.logoIcon {
-  width: 50px;
-  height: 50px;
-  border: 2px solid white;
-  border-radius: 8px;
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  font-weight: 700;
-  color: white;
-  font-size: 18px;
-  line-height: 1;
-  gap: 2px;
 }
 
 .brandSection h3 {
   font-size: 1.5rem;
   margin: 0;
+  font-weight: 700;
 }
 
-.brandSection p {
+.tagline {
   color: #AFDFE4;
   margin: 0;
+  font-size: 0.95rem;
 }
 
-.contactSection h4,
-.linkSection h4 {
-  margin-bottom: 1rem;
-  font-size: 1.1rem;
-}
-
-.contactSection p {
-  margin: 0.5rem 0;
-  color: #E6E7E8;
-}
-
-.linkSection {
+.socialSection {
   display: flex;
-  flex-direction: column;
-  gap: 0.75rem;
+  gap: 1rem;
+  align-items: center;
 }
 
-.linkSection a {
+.socialIcon {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 50%;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.socialIcon:hover {
+  background: #AFDFE4;
+  color: #3B3836;
+  transform: translateY(-2px);
+}
+
+.companyInfo {
+  margin-bottom: 1.5rem;
+  line-height: 1.8;
+}
+
+.companyInfo p {
+  margin: 0.3rem 0;
+  color: #E6E7E8;
+  font-size: 0.9rem;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  flex-wrap: wrap;
+}
+
+.links a {
   color: #E6E7E8;
   text-decoration: none;
+  font-size: 0.9rem;
   transition: color 0.3s ease;
 }
 
-.linkSection a:hover {
+.links a:hover {
   color: #AFDFE4;
+}
+
+.links .bold {
+  font-weight: 700;
+}
+
+.divider {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+.description {
+  margin-bottom: 2rem;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.description p {
+  margin: 0.3rem 0;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.85rem;
+  line-height: 1.6;
 }
 
 .copyright {
   text-align: center;
-  padding-top: 2rem;
+  padding-top: 1.5rem;
   border-top: 1px solid rgba(255, 255, 255, 0.1);
-  color: #E6E7E8;
+  color: rgba(255, 255, 255, 0.6);
 }
 
 .copyright p {
   margin: 0;
+  font-size: 0.9rem;
 }
 
 @media (max-width: 768px) {
   .footer {
-    padding: 3rem 1.5rem 1.5rem;
+    padding: 2rem 1.5rem 1.5rem;
   }
 
-  .footerContent {
-    grid-template-columns: 1fr;
+  .footerTop {
+    flex-direction: column;
     gap: 2rem;
+  }
+
+  .brandSection {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .socialSection {
+    width: 100%;
+    justify-content: flex-start;
+  }
+
+  .links {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  
+  .divider {
+    display: none;
   }
 }
 

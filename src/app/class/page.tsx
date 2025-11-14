@@ -2,6 +2,7 @@ import styles from "./class.module.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import Image from "next/image";
+import Link from "next/link";
 
 export default function ClassPage() {
   return (
@@ -143,7 +144,7 @@ export default function ClassPage() {
       <section className={styles.ctaSection}>
         <h2>교육 프로그램 신청</h2>
         <p>전문적인 교육으로 성공 창업을 시작하세요</p>
-        <button className={styles.ctaButton}>교육 신청하기</button>
+        <Link href="/education" className={styles.ctaButton}>교육 신청하기</Link>
       </section>
 
       <Footer />

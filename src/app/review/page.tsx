@@ -1,6 +1,7 @@
 import styles from "./review.module.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import Link from "next/link";
 
 export default function ReviewPage() {
   return (
@@ -152,7 +153,7 @@ export default function ReviewPage() {
       <section className={styles.ctaSection}>
         <h2>당신도 성공의 주인공이 될 수 있습니다</h2>
         <p>지금 바로 셀룰스킨과 함께하세요</p>
-        <button className={styles.ctaButton}>상담 신청하기</button>
+        <Link href="/contact" className={styles.ctaButton}>상담 신청하기</Link>
       </section>
 
       <Footer />

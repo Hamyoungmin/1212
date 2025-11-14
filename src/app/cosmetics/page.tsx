@@ -1,6 +1,7 @@
 import styles from "./cosmetics.module.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import Link from "next/link";
 
 export default function CosmeticsPage() {
   return (
@@ -155,8 +156,8 @@ export default function CosmeticsPage() {
         <h2>지금 바로 시작하세요</h2>
         <p>가까운 셀룰스킨 매장에서 만나보실 수 있습니다</p>
         <div className={styles.ctaButtons}>
-          <button className={styles.ctaButton}>매장 찾기</button>
-          <button className={styles.ctaButtonSecondary}>상담 신청</button>
+          <Link href="/store#search" className={styles.ctaButton}>매장 찾기</Link>
+          <Link href="/contact" className={styles.ctaButtonSecondary}>상담 신청</Link>
         </div>
       </section>
 

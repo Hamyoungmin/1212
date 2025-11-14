@@ -221,6 +221,7 @@
   background: linear-gradient(135deg, #AFDFE4 0%, #9bcdd2 100%);
   text-align: center;
   color: white;
+  margin-bottom: -5rem;
 }
 
 .contactCTA h2 {

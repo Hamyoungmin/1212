@@ -39,7 +39,7 @@ export default function StorePage() {
       </section>
 
       {/* Store Search */}
-      <section className={styles.storeSearch}>
+      <section id="search" className={styles.storeSearch}>
         <h2>매장 찾기</h2>
         <div className={styles.searchBox}>
           <input 
@@ -65,12 +65,12 @@ export default function StorePage() {
       <section className={styles.storeList}>
         <div className={styles.storeCards}>
           {[
-            { name: "강남점", address: "서울시 강남구 테헤란로 123", phone: "02-1234-5678" },
-            { name: "홍대점", address: "서울시 마포구 홍익로 456", phone: "02-2345-6789" },
-            { name: "분당점", address: "경기도 성남시 분당구 정자동 789", phone: "031-3456-7890" },
-            { name: "부산점", address: "부산시 해운대구 센텀로 321", phone: "051-4567-8901" },
-            { name: "대전점", address: "대전시 유성구 대학로 654", phone: "042-5678-9012" },
-            { name: "광주점", address: "광주시 동구 중앙로 987", phone: "062-6789-0123" },
+            { name: "강남점", address: "서울시 강남구 테헤란로 123", phone: "02-3456-7890" },
+            { name: "홍대점", address: "서울시 마포구 홍익로 456", phone: "02-3457-8901" },
+            { name: "분당점", address: "경기도 성남시 분당구 정자동 789", phone: "031-8901-2345" },
+            { name: "부산점", address: "부산시 해운대구 센텀로 321", phone: "051-7890-1234" },
+            { name: "대전점", address: "대전시 유성구 대학로 654", phone: "042-4567-8901" },
+            { name: "광주점", address: "광주시 동구 중앙로 987", phone: "062-5678-9012" },
           ].map((store, index) => (
             <div key={index} className={styles.storeCard}>
               <div className={styles.storeNumber}>{String(index + 1).padStart(2, '0')}</div>
